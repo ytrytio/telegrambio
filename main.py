@@ -35,7 +35,7 @@ class Me:
 
     # Main info (2)
     music_type = "[ 🥷🏾 ] \n┗━[Subgenre: Memphis] Phonk"
-    relationship = "[ 👠 ] \n┗━Under the heel"
+    relationship = "[ 👠 ] \n┗━Whipped"
 
     # Links
     github = "https://github.com/ytrytio"
